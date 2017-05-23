@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-1. [Follow Along|Part-1:-Follow-Along]
+1. [[Follow Along|Part-1:-Follow-Along]]
 2. [Going Git][02]
 3. [NPMing Around][03]
 4. [Testing 1-2-3!][04]
