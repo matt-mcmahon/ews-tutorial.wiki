@@ -1,0 +1,1 @@
+![Obligatory Punny Mascot](https://cdn.okccdn.com/php/load_okc_image.php/images/1x1/500x500/140x1/558x419/0/4234132680811488023.jpeg)
