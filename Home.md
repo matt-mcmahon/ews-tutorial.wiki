@@ -13,8 +13,7 @@ But there's a few reasons I wanted to write yet-another-node-tutorial:
 
 __First__,
 I wanted an example that used modern JavaScript idioms but didn't require complex tooling.
-We'll be building our project on the latest Node release (version 7, at the time of writing) and won't be shy about using the latest JavaScript features.
-We won't be using [Babel][10] or anything other than [NPM][11] to manage our project.
+We will be building our project on the latest Node release and using all the latest JavaScript features, but we will not use [Babel][10] or any complicated build process to build or compile our code.
 
 __Second__,
 I wanted to start a project using a [test-first][02] approach.
