@@ -60,7 +60,7 @@ If you're installing Node or Git for the first time, I recommend configuring a c
 
 Let's configure NPM first:
 
-```terminal
+```PowerShell
 > npm config set init.author.name "Your Name"
 > npm config set init.author.email your@email.address
 > npm config set init.author.url https://your.url
@@ -68,7 +68,7 @@ Let's configure NPM first:
 You can verify these settings using NPM's corresponding `config get` command.
 For example:
 
-```terminal
+```PowerShell
 > npm config set init.author.name "Matt McMahon"
 > npm config get init.author.name
 Matt McMahon
@@ -76,7 +76,7 @@ Matt McMahon
 
 Now let's set similar defaults for Git:
 
-```terminal
+```PowerShell
 > git config --global user.name "Your Name"
 > git config --global user.email your@email.address
 ```
@@ -84,7 +84,7 @@ Now let's set similar defaults for Git:
 To verify Git settings, omit the value from the command.
 For example:
 
-```terminal
+```PowerShell
 > git config --global user.name "Matt McMahon"
 > git config --global user.name
 Matt McMahon
