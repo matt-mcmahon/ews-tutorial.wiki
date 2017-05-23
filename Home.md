@@ -114,7 +114,7 @@ If you're curious, I'm using the following:
 [04]: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 [05]: https://www.microsoft.com/en-us/windows
 [06]: https://code.visualstudio.com/
-[07]: https://msdn.microsoft.com/en-us/powershell/mt173057.aspx
+[07]: https://microsoft.com/powershell
 [08]: bash
 [09]: https://code.visualstudio.com/docs/editor/integrated-terminal
 [10]: babel
