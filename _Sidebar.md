@@ -1,1 +1,1 @@
-![Obligatory Punny Mascot](https://cdn.okccdn.com/php/load_okc_image.php/images/1x1/500x500/140x1/558x419/0/4234132680811488023.jpeg)
+![Obligatory Punny Mascot](https://gdcrza.bn1304.livefilestore.com/y4m70ayCFh0ArVlMUfdkWvuDQpc6zUo4CcjPfvMIgdjFuTSA2tg_FdWuvjs8bbdt7E5yPkt6vCXy2M5_fwF0gdFvMImyBh7M0AHkfaP3AvgI_4sKCft_B-r57kJQbdAUBW3Ew9Ppdbvuz4L1uQS-KbYFbhq-TWlGKGxsZM7Yp6kyke-osyZm81NWqXx7-JA4JDyccr2XzcHYagk75jzJMcBsw/sheep-160040_1280.png)
