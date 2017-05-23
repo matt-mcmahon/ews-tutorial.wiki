@@ -8,7 +8,7 @@ Table of Contents
 
 
 
-[01]:Part-1:-Follow-Along
+[01]: Part-1:-Follow-Along
 [02]: https://github.com/lostcreation/echo-tutorial/wiki/Part-2:-Going-Git
 [03]: https://github.com/lostcreation/echo-tutorial/wiki/Part-3:-NPMing-Around
 [04]: https://github.com/lostcreation/echo-tutorial/wiki/Part-4:-Testing-1-2-3!
