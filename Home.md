@@ -38,7 +38,7 @@ I'm going to show you a few tricks that make this process easier.
 
 
 
-💾 Required Software
+📀 Required Software
 ====================
 
 Sticking with the minimalist theme, there are only two programs you absolutely need to have installed on your development machine:
