@@ -38,8 +38,8 @@ I'm going to show you a few tricks that make this process easier.
 
 
 
-Required Software
-=================
+💾 Required Software
+====================
 
 Sticking with the minimalist theme, there are only two programs you absolutely need to have installed on your development machine:
 
@@ -52,8 +52,8 @@ This will let us use many modern JavaScript features without a complicated build
 
 
 
-Recommended Settings
-====================
+⚙ Recommended Settings
+======================
 
 If you're installing Node or Git for the first time, I recommend configuring a couple of global settings so these programs can properly attribute you. Specifically, Node and Git should know your name, email address, and url (if any). This is easily done with a few console commands.
 
@@ -93,8 +93,8 @@ For more information on Git check chapter [1.6 Getting Started - First-Time GIT 
 
 
 
-Other Software
-==============
+💿 Other Software
+=================
 
 I'm using [Windows 10][05], [Visual Studio Code][06], and Window's [Power Shell][07] as my development programs.
 Most of my workflow should translate well to any platform and tool chain you'd prefer to use.
