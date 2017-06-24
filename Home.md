@@ -106,7 +106,11 @@ If you're curious, I'm using the following:
 1. [Visual Studio Code][06], v1.10.1
 2. [Windows Power Shell][07] (see [Integrated Terminal][09] in the _Visual Studio Docs_)
 
-
+[0]: ./
+[1]: 1.-Going-Git
+[2]: 2.-NPMing-Around
+[3]: 3.-Testing-1-2-3!
+[4]: 4.-Servers-For-Everyone!
 
 [01]: https://nodejs.org/
 [02]: test-first
