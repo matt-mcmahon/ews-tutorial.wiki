@@ -43,7 +43,7 @@ I'm going to show you a few tricks that make this process easier.
 
 Sticking with the minimalist theme, there are only two programs you absolutely need to have installed on your development machine:
 
-1. [Node.js][01], v7.7.1 or newer.
+1. [Node.js][01], v8 or newer.
 2. [Git Source Control Manager][03], v2.12.0 or newer.
 
 Earlier versions may work in some cases, but we will be targeting Node.js version 7.
