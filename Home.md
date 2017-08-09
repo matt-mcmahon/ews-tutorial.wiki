@@ -1,10 +1,6 @@
 Thanks for checking out my _Let's Build_ tutorial!
 
-I'm going to walk you through building _Echo Web Server_, or _EWS_ —
-queue obligatory punny mascot! — on the [Node.js™][01] platform.
-
-![Obligatory punny mascot!](https://gdcrza.bn1304.livefilestore.com/y4m70ayCFh0ArVlMUfdkWvuDQpc6zUo4CcjPfvMIgdjFuTSA2tg_FdWuvjs8bbdt7E5yPkt6vCXy2M5_fwF0gdFvMImyBh7M0AHkfaP3AvgI_4sKCft_B-r57kJQbdAUBW3Ew9Ppdbvuz4L1uQS-KbYFbhq-TWlGKGxsZM7Yp6kyke-osyZm81NWqXx7-JA4JDyccr2XzcHYagk75jzJMcBsw/sheep-160040_1280.png)
-
+I'm going to walk you through building _Echo Web Server_, or _EWS_ (queue obligatory punny mascot!) on the [Node.js™][01] platform.
 Our little server will do two things:
 
 1. It will respond to any request with a simple web page that describes the request.
