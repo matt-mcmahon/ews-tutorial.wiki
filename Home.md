@@ -29,7 +29,8 @@ For development, we're going to limit ourselves to a few testing and code qualit
 
 __Finally__,
 I wanted an example that adhered to Node's "best practices" — as I understand them!
-(If I do something stupid, kindly let me know.)
+This is going to be a learning process for both of us;
+so if I do something stupid, kindly let me know!
 One consequence of this is that __we will not use any global packages__, not even for development.
 Every NPM dependency — including command line utilities — will be installed local to our project.
 
