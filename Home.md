@@ -2,6 +2,9 @@ Thanks for checking out my _Let's Build_ tutorial!
 
 I'm going to walk you through building _Echo Web Server_, or _EWS_ —
 queue obligatory punny mascot! — on the [Node.js™][01] platform.
+
+![Obligatory punny mascot!]()
+
 Our little server will do two things:
 
 1. It will respond to any request with a simple web page that describes the request.
