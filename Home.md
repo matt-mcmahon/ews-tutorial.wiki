@@ -101,7 +101,7 @@ Other Software
 
 I'm using [Windows 10][05], [Visual Studio Code][06], and Window's [Power Shell][07] as my development programs.
 Most of my workflow should translate well to any platform and tool chain you'd prefer to use.
-Specifically, any console commands that I ask you to type should work as-is in [BASH][08] or Power Shell.
+Specifically, any console commands that I ask you to type should work as-is in [BASH][08] and Power Shell.
 
 If you're curious, I'm using the following:
 
