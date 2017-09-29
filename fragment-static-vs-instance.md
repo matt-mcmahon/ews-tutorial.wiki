@@ -17,7 +17,7 @@ foo.greet() //-> 'foo says, "Hi!"'
 ```
 
 The `greet` function refers to `this` internally;
-that's what makes it an instance method.
+that's what makes it an **instance** method.
 It needs to be attached to an object -- the instance -- in order to behave as expected.
 If you try:
 
@@ -38,9 +38,9 @@ const sayHi = foo.greet
 sayHi() // -> ???
 ```
 
-At may get the message 'undefined says, "Hi!"'
-In [strict mode][use strict], you'll have an unhandled error;
-which is bad enough, but worse outcomes are possible.
+You'll either get the message 'undefined says, "Hi!"',
+or (if you're in [strict mode][strict]) you'll have an unhandled error.
+An unhandled error is bad enough, but worse outcomes are possible.
 If you're not careful you can accidentally mutate state
 and create a bug that's very difficult to track down.
 
@@ -69,5 +69,16 @@ foo.greet() //-> 'foo says, "Hi!"'
 
 Here, `foo.greet` doesn't rely on `this`, and instead references `foo` directly.
 No matter how we call it, the function referenced originally as `foo.greet` will return 'foo says, "Hi!"'.
-(Unless we assign a new value to `foo.name`, but that's a discussion for later!)
-This sacrifices flexibility for predictability, a trade-off that is often worth wile.
+This is true if we assign the `greet` method to another object,
+and also when we extract the *greet* method from *foo* as a stand-alone variable.
+
+> ### Note:
+> In this example, we can mutate `foo.name` and assign a value
+> (e.g. `foo.name = "bob"`).
+> This will change the output of `fooSayHi` and `bar.greet`.
+> We have options that let us prevent mutation
+> or make sure the function always uses the original value for name,
+> but that's a discussion for later!
+
+This sacrifices flexibility for predictability,
+a trade-off that is often worthwhile.
