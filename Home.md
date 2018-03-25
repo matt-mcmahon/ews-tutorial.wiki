@@ -34,7 +34,7 @@ One consequence of this is that __we will not use any global packages__, not eve
 Every NPM dependency — including command line utilities — will be installed local to our project.
 
 Few Node tutorials ask you to work this way, so this may be your first introduction to this practice.
-I'm going to show you a few tricks that make this process easier.
+Recent releases of NPM make this practice trivial, however, so now's a great time to start avoiding global packages!
 
 
 
@@ -44,11 +44,11 @@ Required Software
 
 Sticking with the minimalist theme, there are only two programs you absolutely need to have installed on your development machine:
 
-1. [Node.js][01], v8 or newer.
+1. [Node.js][01], v9 or newer.
 2. [Git Source Control Manager][03], v2.12.0 or newer.
 
-Earlier versions may work in some cases, but we will be targeting Node.js version 8.
-Our code will run natively on Node 8 without any translation or compilation steps.
+Earlier versions may work in some cases, but we will be targeting Node.js version 9.
+Our code will run natively on Node 9 without any translation or compilation steps.
 This will let us use many modern JavaScript features without a build step.
 
 
@@ -57,20 +57,22 @@ This will let us use many modern JavaScript features without a build step.
 Recommended Settings
 ====================
 
-If you're installing Node or Git for the first time, I recommend configuring a couple of global settings so these programs can properly attribute you. Specifically, Node and Git should know your name, email address, and url (if any). This is easily done with a few console commands.
+If you're installing Node or Git for the first time, I recommend configuring a couple of global settings so these programs can properly attribute you.
+Specifically, Node and Git should know your name, email address, and url (if any).
+This is easily done with a few console commands.
 
-Let's configure NPM first:
+Let's configure NPM first. Please use your own name, email address, and url!
 
 ```PowerShell
-> npm config set init.author.name "Your Name"
-> npm config set init.author.email your@email.address
-> npm config set init.author.url https://your.url
+> npm config set init.author.name "Matt McMahon"
+> npm config set init.author.email email@matt-mcmahon.com
+> npm config set init.author.url http://matthewcodes.com
 ```
+
 You can verify these settings using NPM's corresponding `config get` command.
 For example:
 
 ```PowerShell
-> npm config set init.author.name "Matt McMahon"
 > npm config get init.author.name
 Matt McMahon
 ```
@@ -78,15 +80,14 @@ Matt McMahon
 Now let's set similar defaults for Git:
 
 ```PowerShell
-> git config --global user.name "Your Name"
-> git config --global user.email your@email.address
+> git config --global user.name "Matt McMahon"
+> git config --global user.email email@matt-mcmahon.com
 ```
 
 To verify Git settings, omit the value from the command.
 For example:
 
 ```PowerShell
-> git config --global user.name "Matt McMahon"
 > git config --global user.name
 Matt McMahon
 ```
@@ -106,7 +107,7 @@ Specifically, any console commands that I ask you to type should work as-is in [
 If you're curious, I'm using the following:
 
 1. [Windows 10 Pro][05], v1607
-1. [Visual Studio Code][06], v1.10.1
+1. [Visual Studio Code][06], v1.21.1
 2. [Windows Power Shell][07] (see [Integrated Terminal][09] in the _Visual Studio Docs_)
 
 [0]: ./

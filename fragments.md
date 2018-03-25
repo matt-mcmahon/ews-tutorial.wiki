@@ -28,3 +28,23 @@ module.exports = {
 
 What's a "then function?
 What's a "promise", and why would I want to resolve it?
+
+
+
+
+
+
+
+
+
+
+
+JavaScript has first-class functions.
+What this means is that you can "put" functions anywhere you can put any other value.
+You can assign it to a variable, e.g. `const sayHello = function () { return 'hello' }`,
+or pass it to another function as a parameter.
+Let's rewrite lines 5, 6, and 7, to be more explicit.
+
+First, pull out the test description into a const declaration:
+
+```Javascript
