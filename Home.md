@@ -12,7 +12,7 @@ But there's a few reasons I wanted to write yet-another-node-tutorial:
 
 __First__,
 Many JavaScript tutorials require complex tooling.
-While there are good reasons for tooling, there's value in a simpler, modern, tutorial that shows what we can do without transpilers, packagers, and the like.
+While there are good reasons for tooling, there's value in a simpler, modern tutorial that shows what we can do without transpilers, packagers, and the like.
 We will be building our project on the latest Node release and using all the latest JavaScript features, but we will not use [Babel][10] or any complicated build process to build or compile our code.
 
 __Second__,
@@ -31,7 +31,7 @@ I wanted an example that adhered to Node's "best practices" (as I understand the
 This is going to be a learning process for both of us;
 so if I do something stupid, kindly let me know!
 One consequence of this is that __we will not use any global packages__, not even for development.
-Every NPM dependency — including command line utilities — will be installed local to our project.
+Every NPM dependency &ndash; including command line utilities &ndash; will be installed local to our project.
 
 Few Node tutorials ask you to work this way, so this may be your first introduction to this practice.
 Recent releases of NPM make this practice trivial, however, so now's a great time to start avoiding global packages!
@@ -61,11 +61,11 @@ If you're installing Node or Git for the first time, I recommend configuring a c
 Specifically, Node and Git should know your name, email address, and url (if any).
 This is easily done with a few console commands.
 
-Let's configure NPM first. Please use your own name, email address, and url!
+Let's configure NPM first. Open a shell (terminal, or command prompt) and configure NPM using the following commands, but you're own information:
 
 ```PowerShell
 > npm config set init.author.name "Matt McMahon"
-> npm config set init.author.email email@matt-mcmahon.com
+> npm config set init.author.email contact@matthewcodes.com
 > npm config set init.author.url http://matthewcodes.com
 ```
 
@@ -81,7 +81,7 @@ Now let's set similar defaults for Git:
 
 ```PowerShell
 > git config --global user.name "Matt McMahon"
-> git config --global user.email email@matt-mcmahon.com
+> git config --global user.email contact@matthewcodes.com
 ```
 
 To verify Git settings, omit the value from the command.
